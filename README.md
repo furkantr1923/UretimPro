@@ -1,6 +1,5 @@
 # 🏭 ÜretimPro · Üretim İzlenebilirlik ve Kalite Yönetim Sistemi
 
-![CI](https://github.com/furkantr1923/UretimPro/actions/workflows/ci.yml/badge.svg)
 
 Hammaddeden sevkiyata kadar **her parçanın geçmişini** kayıt altına alan, **SPC ile erken uyarı** veren, **OEE ve duruş analizi** yapan ve **uygunsuzlukları elektronik imzayla yöneten** bir fabrika yazılımı (MES).
 
